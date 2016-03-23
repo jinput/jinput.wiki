@@ -1,6 +1,6 @@
-Welcome to the jinput wiki!
+Welcome to the Jinput wiki!
 
-JInput is a cross-platform API for the discovery and polling of input devices, ranging from the keyboard and mouse to more  joysticks and game pads.
+JInput is a cross-platform API for the discovery and polling of input devices, ranging from the keyboard and mouse to  joysticks and game pads.
 
 The range of supported devices depends on the underlying OS. On Windows, JInput employs DirectInput, on Linux it relies on /dev/input/event* device nodes, and there's a Mac OS X version as well.
 
