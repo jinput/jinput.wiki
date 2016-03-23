@@ -8,4 +8,4 @@ JInput first appeared in 2003, as part of a collection of open-source technologi
 
 To learn more please read the [[Getting Started|Getting-started-with-JInput]] page.
 
-To see code examples, please read the [[Code Examples|Code-Example]] page.
+To see code examples, please read the [[Code Example|Code-Example]] page.
