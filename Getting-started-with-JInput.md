@@ -23,3 +23,5 @@ On windows you'll need to change the :'s to ;'s
 Without reproducing the javadoc here, the basic principle is that you ask the DefaultControllerEnvironment for a list of controllers. Controllers are *things*, a joystick, the keyboard etc. Each controller potentially has subcontrollers, but for most devices, these are not used. 
 Each controller also has a list of components, buttons and axis.
 Components have a value and a bunch of information about it, relative or absolute, normalised (values are between -1 and +1).
+
+A detailed instruction on how to setup JInput on Mac OS X using Eclipse is available [here](http://www.bartneck.de/2017/08/14/tutorial-on-how-to-install-and-setup-jinput-on-mac-os-x-using-eclipse/).
