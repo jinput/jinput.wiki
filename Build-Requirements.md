@@ -1,5 +1,3 @@
-# Build Requirements
-
 ## Windows
 
 TODO
