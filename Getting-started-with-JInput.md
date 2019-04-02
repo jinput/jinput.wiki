@@ -1,5 +1,5 @@
-* Go [here](http://ci.newdawnsoftware.com/job/JInput/) and download the latest JInput binaries.
-* Unpack the zip file somewhere temporarily. You should get a dist folder, and in there, 
+* Go [here](https://search.maven.org/search?q=g:net.java.jinput%20AND%20a:jinput&core=gav) and download the latest JInput jar and natives-all.jar.
+* Unpack the natives-all.jar file somewhere temporarily. You should get a dist folder, and in there, 
     * jinput-dx8.dll
     * jinput-raw.dll
     * jinput-test.jar
