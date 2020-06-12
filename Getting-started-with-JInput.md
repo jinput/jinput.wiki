@@ -13,9 +13,9 @@ The jinput-test.jar contains 3 test applications, one to dump the name and detai
 
 You can run the tests in the dist folder by running
 ``` bash
-java -Djava.library.path=. -cp jinput.jar:jinput-test.jar net.java.games.input.test.ControllerTextTest
-java -Djava.library.path=. -cp jinput.jar:jinput-test.jar net.java.games.input.test.ControllerReadTest
-java -Djava.library.path=. -cp jinput.jar:jinput-test.jar net.java.games.input.test.RumbleTest
+java -Djava.library.path=. -cp jinput.jar:jinput-test.jar net.java.games.input.ControllerTextTest
+java -Djava.library.path=. -cp jinput.jar:jinput-test.jar net.java.games.input.ControllerReadTest
+java -Djava.library.path=. -cp jinput.jar:jinput-test.jar net.java.games.input.RumbleTest
 ```
 
 On windows you'll need to change the :'s to ;'s
